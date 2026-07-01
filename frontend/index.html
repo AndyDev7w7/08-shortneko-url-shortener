@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShortNeko</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <p class="eyebrow">ShortNeko</p>
+      <h1>Short links, clean paws, no mystery redirects.</h1>
+    </section>
+    <section class="panel">
+      <form id="shortenForm">
+        <input id="url" type="url" placeholder="https://example.com/very-long-link" required>
+        <input id="customCode" placeholder="custom code (optional)">
+        <button type="submit">Shorten</button>
+      </form>
+      <p id="status" class="status"></p>
+    </section>
+    <section id="links" class="links"></section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
